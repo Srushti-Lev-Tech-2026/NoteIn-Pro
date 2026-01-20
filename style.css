@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    min-height: 100vh;
+}
+
+/* ==========================
+   HEADER
+========================== */
+.header {
+    background: #ffffff;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e0e0e0;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+.header h2 {
+    color: #333;
+}
+
+.Create-btn {
+    padding: 10px 18px;
+    background: #4f8ef7;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.Create-btn:hover {
+    background: #3c79d8;
+}
+
+/* ==========================
+   NOTES DISPLAY
+========================== */
+.display {
+    padding: 25px;
+    margin: 20px;
+    background: #eef2f7;
+    border-radius: 16px;
+    min-height: 300px;
+}
+
+.display h3 {
+    color: #666;
+    text-align: center;
+}
+
+/* ==========================
+   NOTE CARD
+========================== */
+.note {
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.note:hover {
+    transform: scale(1.02);
+}
+
+.note h3 {
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.note p {
+    margin-bottom: 10px;
+    color: #444;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+.note small {
+    color: #888;
+    font-size: 0.8rem;
+}
+
+/* ==========================
+   3-DOT MENU
+========================== */
+.note-actions {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.menu {
+    position: absolute;
+    right: 0;
+    top: 28px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    display: none;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.menu button {
+    width: 100%;
+    padding: 8px 14px;
+    border: none;
+    background: none;
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.menu button:hover {
+    background: #f0f0f0;
+}
+
+.edit-btn {
+    color: #007bff;
+}
+
+.delete-btn {
+    color: #d9534f;
+}
+
+/* ==========================
+   POPUP MODAL
+========================== */
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-content {
+    background: #fff;
+    padding: 22px;
+    border-radius: 14px;
+    width: 500px;
+    max-width: 90%;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* ==========================
+   FORM
+========================== */
+.popup-content label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.popup-content input,
+.popup-content textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.popup-content textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+.Save-btn {
+    background: #28a745;
+    color: #fff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.Save-btn:hover {
+    background: #218838;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.close-btn:hover {
+    background: #b52a37;
+}
+
+
+footer{
+    text-align: center;
+    padding: 15px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-top: none;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+/* ==========================
+   RESPONSIVE
+========================== */
+@media (max-width: 600px) {
+    .display {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .popup-content {
+        width: 95%;
+    }
+}
